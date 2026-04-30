@@ -1,0 +1,37 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#03A9F4">
+
+    <TextView
+        android:text="Your Interests"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#000000"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:text="You may select up to 10 topics"
+        android:textSize="16sp"
+        android:layout_marginBottom="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <Button android:id="@+id/btnAlgorithm" android:text="Algorithms" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnDataStructure" android:text="Data Structures" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnWebDev" android:text="Web Development" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnTesting" android:text="Testing" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnAndroid" android:text="Android Development" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <Button android:id="@+id/btnDatabase" android:text="Database" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/btnNext"
+        android:text="Next"
+        android:layout_marginTop="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
